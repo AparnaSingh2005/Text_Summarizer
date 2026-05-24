@@ -1,0 +1,10 @@
+transformers
+torch
+sentencepiece
+flask
+numpy
+pandas
+scikit-learn
+nltk
+tqdm
+requests
